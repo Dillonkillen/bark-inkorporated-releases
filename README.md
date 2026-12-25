@@ -2,15 +2,15 @@
 
 A corgi, a tower, and a lot of ink. Free test version.
 
-## Download version 0.4
+## Download version 0.5
 
 | For | Download |
 | --- | --- |
-| **Windows** | [BarkInk0.4_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-17/BarkInk0.4_Setup.exe) |
-| **Android** | [BarkInk0.4.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-17/BarkInk0.4.apk) |
-| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.4.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-17/BarkInk0.4.dmg) |
+| **Windows** | [BarkInk0.5_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-18/BarkInk0.5_Setup.exe) |
+| **Android** | [BarkInk0.5.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-18/BarkInk0.5.apk) |
+| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.5.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-18/BarkInk0.5.dmg) |
 
-**0.4**: something new is waiting on the start screen. Climbs can be continued later. Progress starts over once, because prices, scoring and unlocks changed.
+**0.5**: the tower now has 50 floors, with new climbing pieces, perks that combine, goals and achievements, and Calm Mode. Progress from 0.4 is kept. Coming from 0.3 or older, progress starts over once.
 
 The newest version is always on the [latest release page](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/latest).
 
@@ -45,7 +45,7 @@ macOS 12 or newer, Apple chip or Intel. Nobody has tried this one on a real Mac 
 
 ## Updates
 
-The game looks for a new version when it opens. On Windows and Android, press **UPDATE** and it does the rest. On a Mac, UPDATE opens the download page. Your progress stays when you update, except for the one-time fresh start in 0.4.
+The game looks for a new version when it opens. On Windows and Android, press **UPDATE** and it does the rest. On a Mac, UPDATE opens the download page. Your progress stays when you update, except for one fresh start if you come from 0.3 or older.
 
 ## Problem reports
 
