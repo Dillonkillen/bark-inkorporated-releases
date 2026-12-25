@@ -2,13 +2,13 @@
 
 A corgi, a tower, and a lot of ink. Free test version.
 
-## Download version 0.2
+## Download version 0.3
 
 | For | Download |
 | --- | --- |
-| **Windows** | [BarkInk0.2_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-15/BarkInk0.2_Setup.exe) |
-| **Android** | [BarkInk0.2.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-15/BarkInk0.2.apk) |
-| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.2.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-15/BarkInk0.2.dmg) |
+| **Windows** | [BarkInk0.3_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-16/BarkInk0.3_Setup.exe) |
+| **Android** | [BarkInk0.3.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-16/BarkInk0.3.apk) |
+| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.3.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-16/BarkInk0.3.dmg) |
 
 The newest version is always on the [latest release page](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/latest).
 
@@ -21,6 +21,8 @@ Windows 10 or 11, 64-bit.
 3. Follow the installer. It puts a Bark INKorporated icon on your desktop. No admin password needed.
 
 Play with the keyboard or a controller. F11 switches to full screen. To remove the game: Windows Settings > Apps > Installed apps > Bark INKorporated.
+
+**Does version 0.2 do nothing when you open it from its icon?** 0.3 has a fix for that. Download the new installer above and run it over the old version. Or open this folder in File Explorer once, start **BarkInk.exe** there and press **UPDATE** in the game: `%LOCALAPPDATA%\Programs\Bark INKorporated`. Your progress stays either way.
 
 ## Install on Android
 
@@ -42,3 +44,7 @@ macOS 12 or newer, Apple chip or Intel. Nobody has tried this one on a real Mac 
 ## Updates
 
 The game looks for a new version when it opens. On Windows and Android, press **UPDATE** and it does the rest. On a Mac, UPDATE opens the download page. Your progress stays.
+
+## Problem reports
+
+The game now sends automatic problem reports, without names, contact details or location. You can turn this off in Settings: **Send problem reports**.
