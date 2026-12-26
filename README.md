@@ -2,15 +2,15 @@
 
 A corgi, a tower, and a lot of ink. Free test version.
 
-## Download version 0.6
+## Download version 0.7
 
 | For | Download |
 | --- | --- |
-| **Windows** | [BarkInk0.6_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-19/BarkInk0.6_Setup.exe) |
-| **Android** | [BarkInk0.6.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-19/BarkInk0.6.apk) |
-| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.6.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-19/BarkInk0.6.dmg) |
+| **Windows** | [BarkInk0.7_Setup.exe](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-20/BarkInk0.7_Setup.exe) |
+| **Android** | [BarkInk0.7.apk](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-20/BarkInk0.7.apk) |
+| **Mac** (**Not yet tested on a real Mac**) | [BarkInk0.7.dmg](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/download/build-20/BarkInk0.7.dmg) |
 
-**0.6**: fixes taps on hidden rows in Settings and in the Inkwell, plus other fixes and improvements. If a setting changed by itself in 0.5, please check your settings. Progress from 0.4 and 0.5 is kept. Coming from 0.3 or older, progress starts over once.
+**0.7**: the Daily Tower, a fresh 15-floor climb every day. A second room, a fridge, colours and visiting dogs for the Dog House. 14 languages, accessibility settings, smoother floors and a shorter tutorial. Progress from 0.4 on is kept. Coming from 0.3 or older, progress starts over once.
 
 The newest version is always on the [latest release page](https://github.com/Dillonkillen/bark-inkorporated-releases/releases/latest).
 
